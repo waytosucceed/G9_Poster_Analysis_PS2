@@ -1,0 +1,39 @@
+{
+  "heading": "G9NL_Poster Analysis(Writing)",
+  "topics": [
+    {
+      "heading": "Poster Analysis",
+      "questions": [
+        {
+          "questionNo": 1,
+          "type": "short",
+          "question": "Create a sentence using the word “Fortuitous”, which means - Happening by chance, often producing a fortunate or beneficial result.",
+          "text_area": "",
+          "answer": ["It was a fortuitous encounter at the library that introduced me to my future mentor."]
+        },
+        
+        {
+          "questionNo": 2,
+          "type": "short",
+          "question": "Create a sentence using the word “Tripartite”, which means - Involving or composed of three parts or parties.",
+          "text_area": "",
+          "answer": ["The peace treaty was a tripartite agreement signed by three neighbouring countries."]
+        },
+        {
+          "questionNo": 3,
+          "type": "short",
+          "question": "Create a sentence using the word “Nondescript”, which means - Lacking distinctive or interesting features; dull or unremarkable.",
+          "text_area": "",
+          "answer": ["She walked past a row of nondescript houses that blended into the background without catching the eye."]
+        },
+        {
+          "questionNo": 4,
+          "type": "long",
+          "question": "<b>Look at the following poster carefully.<br></b><img width = '30%'  src = './assests/images/19.png'><br><b>A)</b> Analyse the poster and create a complete reflection table. <br><b>B)</b> Now, using the completed table, write a short analytical paragraph explaining how the poster uses at least TWO systems or techniques to persuade its audience. ",
+          "text_area": "",
+          "answer": [""]
+        }
+      ]
+    }
+  ]
+}
